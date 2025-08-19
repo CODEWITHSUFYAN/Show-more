@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Show More-Show Less</title>
+<style>
+body { 
+    font-family: Arial, sans-serif;
+     padding: 20px; 
+    }
+#moreText { 
+    display: none;
+
+}
+button { 
+    padding: 8px 14px; 
+    cursor: pointer; 
+    }
+
+
+</style>
+</head>
+<body>
+
+<p>
+Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius iste voluptatem sed inventore doloremque asperiores, voluptates id libero officiis nihil quaerat dolor fugiat, distinctio ipsa deleniti. Assumenda vel doloribus molestias!
+<span id="moreText"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo sapiente animi velit nulla eos deserunt soluta molestiae repudiandae harum voluptate error, sunt aspernatur, iste sequi, nobis laudantium odit ipsum libero!</span>
+</p>
+<button id="toggleBtn">Show More</button>
+
+
+<script>
+let  btn = document.getElementById("toggleBtn");
+let  moreText = document.getElementById("moreText");
+
+
+btn.addEventListener("click", function() {
+if (moreText.style.display === "none") {
+moreText.style.display = "inline";
+btn.textContent = "Show Less";
+} 
+
+else {
+moreText.style.display = "none";
+btn.textContent = "Show More";
+}
+})
+
+
+</script>
+</body>
+</html>
